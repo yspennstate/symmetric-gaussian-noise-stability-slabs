@@ -1,5 +1,7 @@
 # Slabs are more noise stable than balls at large Gaussian measure, for every correlation
 
+Zenodo: [doi:10.5281/zenodo.24233414](https://doi.org/10.5281/zenodo.24233414) (all versions).
+
 Yitzchak Shmalo
 
 Paper: [paper/main.pdf](paper/main.pdf) (LaTeX source in `paper/main.tex`).
